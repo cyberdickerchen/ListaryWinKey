@@ -1,0 +1,15 @@
+﻿One step left: tell Listary which hotkey to listen for.
+
+1. Open Listary's Options (right-click its tray icon, then Options).
+2. Go to Hotkeys.
+3. Click the box next to "Show Listary" ("Show Listary toolbar" in older versions) and press all five keys at once:
+
+      Ctrl + Shift + Alt + Win + F
+
+4. Optional: turn off "Press Ctrl twice to show/hide Listary" if you trigger it by accident.
+
+Then press the Windows key on its own to open Listary. Pressing it again does whatever Listary does on a second hotkey press (in Listary 6 that switches to File Search). Opened File Search by mistake? Press Win once more within 5 seconds, before typing anything, to go back to the launcher. Shortcuts such as Win+E or Win+D keep working as usual.
+
+ListaryWinKey starts automatically when you sign in. To stop it, use "Stop ListaryWinKey" in the Start menu, or uninstall it from Settings > Apps.
+
+If you used the original ListaryWithWinKey before, stop it and remove it from startup, otherwise the two will cancel each other out.
